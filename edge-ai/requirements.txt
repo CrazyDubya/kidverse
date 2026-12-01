@@ -9,6 +9,5 @@ numpy==1.26.3
 redis==5.0.1
 python-multipart==0.0.31
 aiofiles==23.2.1
-python-jose[cryptography]==3.5.0
 httpx==0.26.0
 prometheus-client==0.19.0
